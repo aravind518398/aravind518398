@@ -1,7 +1,7 @@
 <div align="center">
 
-<img src="assets/hud-5.svg" alt="" width="100%">
+<img src="assets/aravind-portfolio.svg" alt="Aravind R Krishnan" width="100%">
 
-<a href="">Instagram @unknown</a> &nbsp;·&nbsp; <a href="">Instagram @unknown</a>
+<a href="">Instagram @arvnd_rk_</a>
 
 </div>
